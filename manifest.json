@@ -1,10 +1,9 @@
-{
-  "id": "/index.html",
+": "/RsEnhancer/index.html",
   "name": "Rs Enhancer – Photo Enhancer",
   "short_name": "Rs Enhancer",
   "description": "Smart on-device photo enhancement, upscale, and restore tool.",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/RsEnhancer/index.html",
+  "scope": "/RsEnhancer/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0b1020",
